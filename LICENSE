@@ -1,8 +1,9 @@
 BSD 3-Clause License
 
-Copyright (c) 2011, Timothy A. Davis (original SPARSEINV files)
-Copyright (c) 2026, Thomas Leveringhaus (sparseinv_sym and modifications)
-All rights reserved.
+Renewed and extended Version of SPARSEINV by
+Copyright (c) 2026, Thomas Leveringhaus.
+Based on the ideas of SPARSEINV, Copyright (c) 2011, Timothy A. Davis. All Rights Reserved.
+SPDX-License-Identifier: BSD-3-Clause
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
