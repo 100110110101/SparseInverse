@@ -1,7 +1,7 @@
 /* sparseinv.h
- * SPARSEINV, Copyright (c) 2011, Timothy A. Davis. All Rights Reserved.
- * Modifications (standalone C header & sparseinv_sym declaration):
+ * Renewed and extended Version of SPARSEINV by
  * Copyright (c) 2026, Thomas Leveringhaus.
+ * Based on the ideas of SPARSEINV, Copyright (c) 2011, Timothy A. Davis. All Rights Reserved.
  * SPDX-License-Identifier: BSD-3-Clause
  */
 
@@ -58,6 +58,21 @@ extern "C"
         double *Zdiag,
         double *Zx,
         double *Work);
+
+    int sparseinv_asym(
+        ptrdiff_t n,
+        const ptrdiff_t *Lp, const ptrdiff_t *Li, const double *Lx,
+        const ptrdiff_t *Up, const ptrdiff_t *Uj, const double *Ux,
+        const double *D,
+        double *diag, double *zl, double *zu,
+        void *Work);
+
+    int sparseinv_block(
+        Int n,
+        const Int *Lp, const Int *Li, const double *Lx,
+        const double *D_diag, const double *D_sub, const Int *bsize,
+        double *z_diag, double *z_sub, double *zx,
+        void *Work);
 
 #ifdef __cplusplus
 }

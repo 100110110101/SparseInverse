@@ -1,14 +1,7 @@
 /* sparseinv_sym.c
  * Symmetric sparse inverse subset for A = (L + I) * D * (L + I)^T
  *
- * Copyright (c) 2026, Thomas Leveringhaus. All Rights Reserved.
- * SPDX-License-Identifier: BSD-3-Clause
- *
- * Based on Takahashi's equations and API-compatible with SPARSEINV
- * (Copyright (c) 2011, Timothy A. Davis, BSD-3-Clause).
- */
-
-/* Computes the exact inverse subset Z (diagonal in Zdiag[0..n-1] and
+ * Computes the exact inverse subset Z (diagonal in Zdiag[0..n-1] and
  * strictly lower triangular entries in Zx matching Lp/Li) for a symmetric
  * matrix A = (L + I) * D * (L + I)^T.
  *
@@ -17,6 +10,11 @@
  *   Work[n .. 2*n-1]   -> double *w (holds scattered L[k, j] for k > j)
  *
  * Returns 1 on success, 0 on invalid input or zero diagonal entry.
+ *
+ * Renewed and extended Version of SPARSEINV by
+ * Copyright (c) 2026, Thomas Leveringhaus.
+ * Based on the ideas of SPARSEINV, Copyright (c) 2011, Timothy A. Davis. All Rights Reserved.
+ * SPDX-License-Identifier: BSD-3-Clause
  */
 #include <stddef.h>
 #include "sparseinv.h"
